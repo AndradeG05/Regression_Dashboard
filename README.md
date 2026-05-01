@@ -22,7 +22,7 @@ py -3 -m venv .venv
 pip install -r requirements.txt
 ```
 
-Abra o notebook principal [abalone_regression_dashboard.ipynb](C:\Users\giull\Downloads\abalone-regression-project\abalone_regression_dashboard.ipynb) e execute as células.
+Abra o notebook principal [abalone_regression_dashboard.ipynb] e execute as células.
 
 ---
 ## English US
